@@ -12,6 +12,9 @@ create database with the same name in .env file
 
 php artisan migrate
 
-php artisan seed
+php artisan db:seed
 
 php artisan serve
+
+when run application first time go to this route once
+localhost:8000/start-application
